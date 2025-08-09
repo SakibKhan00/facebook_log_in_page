@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook-Log in or sign up</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f0f2f5;
+    }
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        gap: 50px;
+    }
+    .left {
+        max-width: 400px;
+    }
+    .left h1 {
+        color: #1877f2;
+        font-size: 60px;
+        margin-bottom: 10px;
+    }
+    .left p {
+        font-size: 20px;
+        color: #1c1e21;
+    }
+    .login-box {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        width: 450px;
+    }
+    .login-box input {
+        width: 95%;
+        padding: 14px;
+        margin-bottom: 10px;
+        border: 1px solid #dddfe2;
+        border-radius: 6px;
+        font-size: 16px;
+    }
+    .login-box button {
+        width: 100%;
+        padding: 14px;
+        background-color: #1877f2;
+        border: none;
+        border-radius: 6px;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .login-box button1 {
+        width: 100%;
+        padding: 14px;
+        background-color: #00ce3e;
+        border: none;
+        border-radius: 6px;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .login-box button:hover {
+        background-color: #165cdb;
+    }
+    .login-box a {
+        display: block;
+        text-align: center;
+        margin: 12px 0;
+        color: #1877f2;
+        font-size: 14px;
+        text-decoration: none;
+    }
+    .create-account {
+        background-color: #42b72a;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    .create-account:hover {
+        background-color: #36a420;
+    }
+    .page-link {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 20px;
+    }
+    .page-link a {
+        color: black;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    
+    
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <h1>facebook</h1>
+            <p>Facebook helps you connect and share<br>with the people in your life.</p>
+        </div>
+        <div class="login-box">
+            <form>
+                <input type="text" placeholder="Email address or phone number">
+                <input type="password" placeholder="Password">
+                <button type="submit">Log in</button>
+                <a href="https://www.facebook.com/login/identify/?ctx=recover&ars=facebook_login&from_login_screen=0">Forgotten password?</a>
+                <hr><br>
+                <a href="https://www.facebook.com/r.php?entry_point=login">
+                <button1 type="button">Create new account</button1>
+                </a><br>
+            </form>
+            <div>
+                <a href="https://www.facebook.com/pages/create/?ref_type=registration_form">Create a Page</a> 
+            </div>
+        </div>
+    </div>
+</body>
+</html>
